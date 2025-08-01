@@ -1,0 +1,162 @@
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f4f8;
+  color: #2c3e50;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 20px 30px;
+  background-color: #1e272e;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background-color: #57606f;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: #dfe6e9;
+  color: #1e272e;
+}
+
+/* Filter Form */
+.filter {
+  background: #ffffff;
+  padding: 30px 25px;
+  margin: 30px auto;
+  max-width: 960px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.filter form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.filter select,
+.filter button {
+  padding: 12px 18px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #dcdde1;
+  background-color: #f9fbfd;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.filter button {
+  background-color: #0984e3;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.filter button:hover {
+  background-color: #74b9ff;
+}
+
+/* Blog Cards Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  padding: 40px 20px;
+}
+
+/* Blog Card */
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  max-width: 340px;
+  flex: 1 1 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card .top img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card .bottom {
+  padding: 20px;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #2d3436;
+}
+
+.card p {
+  font-size: 14px;
+  color: #636e72;
+  line-height: 1.6;
+}
+
+/* Card Actions */
+.actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 16px;
+}
+
+.actions a {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0984e3;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.actions a:hover {
+  color: #2d3436;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .filter form {
+    flex-direction: column;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+}
